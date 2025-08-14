@@ -1,0 +1,12 @@
+PUT a 1
+OK
+GET a
+OK 1
+UPDATE a 2
+OK
+GET a
+OK 2
+DELETE a
+OK
+GET a
+NOT_FOUND

@@ -1,0 +1,20 @@
+{
+  "host": "127.0.0.1",
+  "port": 5000,
+  "threads": 32,
+  "duration_seconds": 30,
+  "rate_limit_per_thread": 0, 
+  "mix": {
+    "GET": 0.7,
+    "PUT": 0.2,
+    "DELETE": 0.05,
+    "UPDATE": 0.05
+  },
+  "keyspace": {
+    "count": 1000,
+    "prefix": "key_"
+  },
+  "value_bytes": 64,
+  "metrics_csv": "results.csv",
+  "connection_reuse": true
+}
